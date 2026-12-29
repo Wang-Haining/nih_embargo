@@ -32,21 +32,25 @@ and `figures/fig1.png`. With pip, activate the environment and drop the `uv run`
 
 ## Citation
 
-Archived release: v1.0.1 on Zenodo, https://doi.org/10.5281/zenodo.23826370 (all versions: https://doi.org/10.5281/zenodo.23826369).
-
+Wang, H. (2027). Ending the NIH embargo accelerated public access to funded research, but substantial
+delays remain. *Proceedings of the National Academy of Sciences*, 124(1), e2632834124.
+https://doi.org/10.1073/pnas.2632834124
 
 ```bibtex
-@misc{wang2026embargo,
-  author        = {Wang, Haining},
-  title         = {Ending the {NIH} embargo accelerated public access to funded research, but substantial delays remain},
-  year          = {2026},
-  eprint        = {2609.14842},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.DL},
-  doi           = {10.48550/arXiv.2609.14842},
-  url           = {https://arxiv.org/abs/2609.14842}
+@article{wang2027embargo,
+  author  = {Wang, Haining},
+  title   = {Ending the {NIH} embargo accelerated public access to funded research, but substantial delays remain},
+  journal = {Proceedings of the National Academy of Sciences},
+  year    = {2027},
+  volume  = {124},
+  number  = {1},
+  pages   = {e2632834124},
+  doi     = {10.1073/pnas.2632834124},
+  url     = {https://doi.org/10.1073/pnas.2632834124}
 }
 ```
+
+Code and data: v1.0.1 on Zenodo, https://doi.org/10.5281/zenodo.23826370 (all versions: https://doi.org/10.5281/zenodo.23826369).
 
 Haining Wang, Indiana University School of Medicine, hw56@iu.edu
 
